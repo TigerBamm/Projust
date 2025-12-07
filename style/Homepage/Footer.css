@@ -72,11 +72,15 @@
 }
 
 .payments img {
-    width: 70px;
+    width: 170px;
     margin: 0px 10px;
     justify-content: left;
+    /* display: flex;
+    flex-direction: column; */
+}
+.payments{
     display: flex;
-    flex-direction: column;
+    justify-content: start;
 }
 
 .copyright {
